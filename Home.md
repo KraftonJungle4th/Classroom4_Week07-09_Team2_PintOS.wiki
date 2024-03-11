@@ -1,5 +1,6 @@
 # 개요
-크래프톤 정글 4기 4교육장 7-9주차 2조의 공부 기록용 위키에 오신 것을 환영합니다!
+
+크래프톤 정글 4기 4교육장 7-9주차 2조의 공부 기록 위키에 오신 것을 환영합니다!
 
 이 위키는 정글 커리큘럼의 7-9주차에 진행되는 학습 내용을 요약하여 기술합니다.
 
@@ -30,15 +31,6 @@
 * 32 bit OS vs 64 bit OS
 * [Interrupt](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Interrupt-(%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8))
 * Segmentation Fault
-
-# 목차
-
-이 위키에는 다음 페이지가 포함됩니다.
-
-* [Home](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki) - 현재 페이지
-* INTRODUCTION
-* PROJECT1: THREADS
-* PROJECT2: USER PROGRAMS
 
 # 참고 자료
 
