@@ -27,3 +27,5 @@
 * 32 bit OS vs 64 bit OS
 * [Interrupt](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Interrupt-(%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8))
 * Segmentation Fault
+
+***
