@@ -1,1 +1,40 @@
-Welcome to the Classroom4_Week07-09_Team2_pintos-kaist wiki!
+# 개요
+크래프톤 정글 4기 7-9주차 2조의 공부 기록용 위키에 오신 것을 환영합니다!
+
+이 위키는 정글 커리큘럼의 7-9주차에 진행되는 학습 내용을 요약하여 기술합니다.
+
+# 공부 키워드
+
+이번 주차에서 다룰 공부 키워드는 아래와 같습니다.
+
+## WEEK07-08
+
+* [Process, Thread](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Process,-Thread)
+* [CPU Scheduling 알고리즘](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/CPU-Scheduling-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
+* Semaphore와 Mutex
+* [Race Condition](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Race-Condition)
+* [Deadlock](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Deadlock)
+* [Context Switching](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Context-Switching)
+* [Multi-Level Feedback Queue Scheduler (MLFQS)](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Multi%E2%80%90Level-Feedback-Queue-Scheduler-(MLFQS))
+
+## WEEK08-09
+
+* [User mode vs Kernel mode](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/User-mode-vs-Kernel-mode)
+* [Register vs Memory](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Register-vs-Memory)
+* [User Stack](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/User-Stack)
+* [System Call](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/System-Call)
+* [File Descriptor](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/File-Descriptor-(%ED%8C%8C%EC%9D%BC-%EB%94%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%84%B0))
+* Cache
+* [Atomic Operation](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Atomic-Operation)
+* [rax register](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/rax-register)
+* 32 bit OS vs 64 bit OS
+* [Interrupt](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Interrupt-(%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8))
+* Segmentation Fault
+
+# 목차
+
+이 위키에는 다음 페이지가 포함됩니다.
+
+* [Home](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki) - 현재 페이지
+* Project 1 - Threads
+* Project 2 - User Programs
