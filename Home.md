@@ -36,5 +36,13 @@
 이 위키에는 다음 페이지가 포함됩니다.
 
 * [Home](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki) - 현재 페이지
-* Project 1 - Threads
-* Project 2 - User Programs
+* INTRODUCTION
+* PROJECT1: THREADS
+* PROJECT2: USER PROGRAMS
+
+# 참고 자료
+
+* https://casys-kaist.github.io/pintos-kaist/
+* [KAIST PINTOS 과제 설명서](https://yjohdev.notion.site/KAIST-PINTOS-ebdc8be9d02d4475a4675c7b920e3653)
+* https://maxlevsnail.com/pintos-project-2/
+* [거북이의 쉼터](https://nullbyte.tistory.com/category/%EC%BD%94%EB%94%A9%20%EC%82%BD%EC%A7%88/KAIST%20PINTOS%20%28CS330%29)
