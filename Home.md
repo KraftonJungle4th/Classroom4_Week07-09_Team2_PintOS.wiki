@@ -7,7 +7,7 @@
 
 이번 주차에서 다룰 공부 키워드는 아래와 같습니다.
 
-## WEEK07-08
+## WEEK07-08 (PROJECT1: THREADS)
 
 * [Process, Thread](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Process,-Thread)
 * [CPU Scheduling 알고리즘](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/CPU-Scheduling-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
@@ -17,7 +17,7 @@
 * [Context Switching](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Context-Switching)
 * [Multi-Level Feedback Queue Scheduler (MLFQS)](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Multi%E2%80%90Level-Feedback-Queue-Scheduler-(MLFQS))
 
-## WEEK08-09
+## WEEK08-09 (PROJECT2: USER PROGRAMS)
 
 * [User mode vs Kernel mode](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/User-mode-vs-Kernel-mode)
 * [Register vs Memory](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Register-vs-Memory)
