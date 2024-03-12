@@ -28,7 +28,7 @@
 * [Cache](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Cache)
 * [Atomic Operation](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Atomic-Operation)
 * [rax register](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/rax-register)
-* 32 bit OS vs 64 bit OS
+* [32 bit OS vs 64 bit OS](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/32-bit-OS-vs-64-bit-OS)
 * [Interrupt](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Interrupt-(%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8))
 * Segmentation Fault
 
