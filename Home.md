@@ -12,7 +12,7 @@
 
 * [Process, Thread](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Process,-Thread)
 * [CPU Scheduling 알고리즘](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/CPU-Scheduling-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
-* Semaphore와 Mutex
+* [Semaphore와 Mutex](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Semaphore%EC%99%80-Mutex)
 * [Race Condition](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Race-Condition)
 * [Deadlock](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Deadlock)
 * [Context Switching](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Context-Switching)
