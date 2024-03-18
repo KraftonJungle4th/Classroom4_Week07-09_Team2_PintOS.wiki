@@ -21,7 +21,7 @@
 * [User Stack](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/User-Stack)
 * [System Call](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/System-Call)
 * [File Descriptor](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/File-Descriptor-(%ED%8C%8C%EC%9D%BC-%EB%94%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%84%B0))
-* Cache
+* [Cache](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Cache)
 * [Atomic Operation](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/Atomic-Operation)
 * [rax register](https://github.com/KraftonJungle4th/Classroom4_Week07-09_Team2_Pintos/wiki/rax-register)
 * 32 bit OS vs 64 bit OS
